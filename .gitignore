@@ -1,0 +1,4 @@
+/agent-top
+/*.exe
+*.log
+/dist/
